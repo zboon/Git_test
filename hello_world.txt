@@ -1,1 +1,1 @@
-welcome to the odin project zayd
+This is my first git hello world text.
