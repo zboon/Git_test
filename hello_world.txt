@@ -1,6 +1,1 @@
-This is my first git hello world text.
-
-Hello there!
-
-
-This is Obi-wan Kenoder
+I somehow deleted all of this and created a new file - crazy...
